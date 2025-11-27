@@ -72,6 +72,14 @@ scaffolder:
   # see https://backstage.io/docs/features/software-templates/configuration for software template options
 
 catalog:
+  providers:
+    customProvider:
+      baseUrl: "https://backstage-without-catalog-info.free.beeceptor.com/api/v1/components"
+      schedule:
+        frequency: { minutes: 30 }
+        timeout: { minutes: 1 }
+        initialDelay: { minutes: 1  }
+      enabled: true 
   import:
     entityFilename: catalog-info.yaml
     pullRequestBranchName: backstage-integration
